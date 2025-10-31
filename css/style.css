@@ -1,0 +1,72 @@
+/* Style général de la page */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f2f2f2;
+}
+
+/* Conteneur principal */
+.contenir {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 90%;
+  margin: 20px auto;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Partie gauche : photo + infos perso */
+.partir_gauche {
+  width: 35%;
+  background-color: #3a5a40;
+   color: white;
+  padding: 20px; 
+}
+
+.partir_gauche img {
+  display: block;
+  margin: 0 auto 20px auto;
+  border-radius: 50%;
+   border: 3px solid white;
+}
+
+/* Titres dans la partie gauche */
+.partir_gauche h1 {
+   border-bottom: 2px solid white;
+  padding-bottom: 5px;
+  margin-top: 20px;
+}
+
+/* Partie droite : études, expériences, etc. */
+.partie_droite {
+  width: 65%;
+  padding: 30px;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* Titres principaux */
+.partie_droite h1 {
+  color: #2d6a4f;
+  border-bottom: 2px solid #2d6a4f;
+  padding-bottom: 5px;
+}
+
+/* Listes propres */
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* Nom principal en haut */
+div > p strong {
+  font-size: 1.5em;
+  color: #2d6a4f;
+}

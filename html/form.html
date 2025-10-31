@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nous contacter</title>
+</head>
+<body>
+    <form action="form.html">
+         <fieldset>
+            <legend>nous contacter</legend>
+            <label for="Emailinput">votre Email</label>
+            <input type="text" name="emailinput" id="Emailinput" placeholder="exple@gmail.com" autofocus>
+            <div>
+                <label>sexe</label>
+                <div> 
+                    <input type="radio" name="sexe" id="masculin">
+                    <label for="mascculin">mascculin</label>
+                </div>
+                <div>
+                    <input type="radio" name="sexe" id="feminin">
+                    <label for="feminin">feminin</label>
+                </div>
+                <label>sexe</label>
+                 <select name="sexe" id="sexe">
+                    <option value="M">masculin</option>
+                    <option value="F">feminin</option>
+                  <div>
+                 </select>
+                    <label id="animal">animal prefere</label> 
+                 <select name="animal" id="animal">
+                    <optgroup label="mamifere">
+                        <option>lion</option>
+                        <option>chien</option>
+                    </optgroup>
+                    <optgroup label="poisson">
+                        <option >requin</option>
+                        <option >dophin</option>
+                    </optgroup> 
+                 </select>
+                  </div> 
+                <div> 
+                    <label for="message">votre message</label>
+                    <textarea name="nessage" id="message" cols="30" rows="30" placeholder="votre message"></textarea>
+                </div>
+            </div>
+            <label ><input type="checkbox" name="cgu" checked>j'accepte les conditions d'utilisation</label><br>
+            <input type="submit" value="envoyer un mail">
+            <input type="reset" value="annuler">
+         </fieldset>
+    </form>
+</body>
+</html>
